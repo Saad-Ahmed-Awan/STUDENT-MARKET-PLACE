@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell an Item | CampusCart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-content"><a class="logo" href="index.html">Campus<span>Cart</span></a>
+            <nav class="main-nav"><a href="index.html">Home</a><a href="marketplace.html">Marketplace</a><a
+                    href="categories.html">Categories</a><a class="active" href="sell.html">Sell an Item</a><a
+                    href="about.html">About</a><a href="contact.html">Contact</a></nav><a class="button button-small"
+                href="marketplace.html">Browse items</a>
+        </div>
+    </header>
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Pass it on</p>
+                <h1>List an item</h1>
+                <p>Add the details of the item you would like to sell.</p>
+            </div>
+        </section>
+        <section class="section container form-page">
+            <div class="form-intro">
+                <p class="eyebrow">Seller information</p>
+                <h2>Tell students about your item</h2>
+                <p>Clear details help others understand the item before contacting you.</p>
+                <div class="notice-box"><strong>Selling tip</strong>
+                    <p>Mention any marks or faults so buyers know what to expect.</p>
+                </div>
+            </div>
+            <form class="site-form" action="sell.html" method="get">
+                <div class="form-row">
+                    <div class="form-field"><label for="item-title">Item title</label><input id="item-title" required
+                            type="text" placeholder="e.g. Calculus textbook"></div>
+                    <div class="form-field"><label for="item-price">Price (Rs.)</label><input id="item-price" required
+                            type="number" min="1" placeholder="e.g. 1800"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-field"><label for="item-category">Category</label><select id="item-category"
+                            required>
+                            <option value="">Select a category</option>
+                            <option>Books & Textbooks</option>
+                            <option>Electronics</option>
+                            <option>Stationery</option>
+                            <option>Accessories</option>
+                        </select></div>
+                    <div class="form-field"><label for="item-condition">Condition</label><select id="item-condition"
+                            required>
+                            <option value="">Select condition</option>
+                            <option>New</option>
+                            <option>Like New</option>
+                            <option>Good</option>
+                            <option>Used</option>
+                        </select></div>
+                </div>
+                <div class="form-field"><label for="item-description">Item description</label><textarea
+                        id="item-description" required rows="5"
+                        placeholder="Describe the item's condition and useful details..."></textarea></div>
+                <div class="form-field"><label for="item-image">Product image</label><input id="item-image" type="file"
+                        accept="image/*"><small>Choose a clear photo of your item.</small></div>
+                <div class="form-divider"></div>
+                <h3>Seller details</h3>
+                <div class="form-row">
+                    <div class="form-field"><label for="seller-name">Your name</label><input id="seller-name" required
+                            type="text" placeholder="Enter your name"></div>
+                    <div class="form-field"><label for="seller-contact">Contact information</label><input
+                            id="seller-contact" required type="text" placeholder="Email or phone number"></div>
+                </div>
+                <button class="button" type="submit">Submit</button>
+                <p class="form-help">All fields except the image are required.</p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div><a class="logo footer-logo" href="index.html">Campus<span>Cart</span></a>
+                <p>A student marketplace for useful finds and second chances.</p>
+            </div>
+            <div class="footer-links"><a href="marketplace.html">Marketplace</a><a
+                    href="categories.html">Categories</a><a href="about.html">About</a><a
+                    href="contact.html">Contact</a><a href="faq.html">FAQs</a></div>
+        </div>
+        <div class="container footer-bottom">© 2026 CampusCart. All rights reserved.</div>
+    </footer>
+</body>
+
+</html>
